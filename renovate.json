@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["index.html"],
+      "matchStrings": [
+        "https://cdnjs\\.cloudflare\\.com/ajax/libs/(?<depName>[^/]+)/(?<currentValue>[^/]+)/[^\"'\\s]+"
+      ],
+      "datasourceTemplate": "cdnjs",
+      "versioningTemplate": "semver"
+    }
+  ]
+}

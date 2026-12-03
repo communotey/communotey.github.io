@@ -728,9 +728,6 @@ h1, h2, h3, h4, h5,
       .podcast-entry .text {
         width: calc(100% - 300px); } }
 
-.mejs__container {
-  width: 100% !important; }
-
 @media (max-width: 991.98px) {
   .display-4 {
     font-size: 1.8rem; } }
