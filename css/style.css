@@ -139,12 +139,20 @@ h3 {
 }
 
 .site-logo {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.6rem;
 	font-size: 1.35rem;
 	font-weight: 700;
 	letter-spacing: 0.18em;
 	text-transform: uppercase;
 	color: var(--dark);
 	text-decoration: none;
+}
+
+.site-logo-mark {
+	width: auto;
+	vertical-align: middle;
 }
 
 .site-logo:hover {
