@@ -400,22 +400,49 @@ h3 {
 	background: var(--accent);
 	color: #ffffff;
 	text-decoration: none;
-	padding: 3.5rem 0;
+	padding: 4.5rem 0;
 	text-align: center;
+}
+
+.cta-inner {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.25rem;
+}
+
+.cta-logo {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 4rem;
+	height: 4rem;
+	border-radius: 0.75rem;
+	background: #ffffff;
+	color: var(--accent);
+	box-shadow: 0 8px 24px rgba(10, 46, 63, 0.25);
 }
 
 .cta-band:hover {
 	background: var(--accent-dark);
 }
 
+.cta-band:hover .cta-logo {
+	transform: translateY(-2px);
+}
+
 .cta-band h2 {
 	color: #ffffff;
 	margin: 0;
 	font-size: clamp(1.4rem, 3vw, 1.9rem);
+	max-width: 34rem;
 }
 
 .cta-band:hover h2 {
 	color: #ffffff;
+	text-decoration: underline;
+	text-decoration-thickness: 2px;
+	text-underline-offset: 6px;
 }
 
 .site-footer {
@@ -474,5 +501,9 @@ h3 {
 @media (prefers-reduced-motion: no-preference) {
 	html {
 		scroll-behavior: smooth;
+	}
+
+	.cta-band:hover .cta-logo {
+		transform: translateY(-2px);
 	}
 }
