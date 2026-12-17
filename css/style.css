@@ -185,7 +185,7 @@ h3 {
 .hero {
 	background:
 		linear-gradient(180deg, rgba(13, 59, 79, 0.72), rgba(13, 59, 79, 0.85)),
-		url("../images/hero_1.jpg") center / cover no-repeat;
+		url("../images/hero_1.webp") center / cover no-repeat;
 	color: #ffffff;
 	padding: 7rem 0;
 	text-align: center;
