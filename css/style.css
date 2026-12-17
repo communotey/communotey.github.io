@@ -417,7 +417,6 @@ h3 {
 	justify-content: center;
 	width: 4rem;
 	height: 4rem;
-	border-radius: 0.75rem;
 	background: #ffffff;
 	color: var(--accent);
 	box-shadow: 0 8px 24px rgba(10, 46, 63, 0.25);
