@@ -494,6 +494,24 @@ h3 {
 	margin: 0;
 }
 
+.cta-text-short {
+	display: none;
+}
+
+@media (max-width: 30rem) {
+	.cta-text-full {
+		display: none;
+	}
+
+	.cta-text-short {
+		display: inline;
+	}
+
+	.cta-inner {
+		gap: 1rem;
+	}
+}
+
 @media (prefers-reduced-motion: no-preference) {
 	html {
 		scroll-behavior: smooth;
