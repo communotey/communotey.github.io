@@ -184,7 +184,7 @@ h3 {
 
 .hero {
 	background:
-		linear-gradient(180deg, rgba(13, 59, 79, 0.55), rgba(13, 59, 79, 0.75)),
+		linear-gradient(180deg, rgba(13, 59, 79, 0.72), rgba(13, 59, 79, 0.85)),
 		url("../images/hero_1.jpg") center / cover no-repeat;
 	color: #ffffff;
 	padding: 7rem 0;
@@ -246,7 +246,7 @@ h3 {
 
 .service svg {
 	flex-shrink: 0;
-	color: var(--accent);
+	color: #7fd0d6;
 }
 
 .service p {
@@ -285,7 +285,7 @@ h3 {
 	display: block;
 	font-size: 2rem;
 	font-weight: 700;
-	color: var(--border);
+	color: #76909f;
 	line-height: 1;
 	margin-bottom: 0.75rem;
 }
